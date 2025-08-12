@@ -1,0 +1,62 @@
+<mvc:View controllerName="ladera.cdspo.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page  title="{i18n>title}">
+
+     <Table id = 'page' items="{/Zrk_poheader_i}">
+
+    <headerToolbar>
+         <Toolbar>
+            <content>
+              <ToolbarSpacer/>
+            <Title text="Search Company Code"/>          
+            <SearchField width="10%" change="Searchcmpcode"/>
+            <!-- <SearchField width="20%" liveChange="Searchcmpcode"/> -->
+            <Button  width="10%" text='Sort' icon="sap-icon://alphabetical-order" press="onSortPress"/>
+            </content>
+         </Toolbar>
+      </headerToolbar>
+
+        <columns>
+            <Column>
+            <Text text="Purchasing Document"/>
+            </Column>
+             <Column>
+            <Text text="Company Code"/>
+            </Column>
+             <Column>
+            <Text text="Purchasing Doc Category"/>
+            </Column>
+             <Column>
+            <Text text="Purchasing Doc Type"/>
+            </Column>
+             <Column>
+            <Text text="Supplier's Acc Num"/>
+            </Column>
+            <Column>
+            <Text text="Purchasing Org"/>
+            </Column>
+             <Column>
+            <Text text="Status"/>
+            </Column>
+         
+        </columns>
+        <items>
+        <ColumnListItem type="Navigation" press="onorderListItemPress">
+        
+        <cells>
+            <Text text="{Ebeln}"/>
+            <Text text="{Bukrs}"/>
+            <Text text="{Bstyp}"/>
+            <Text text="{Bsart}"/>
+            <Text text="{Lifnr}"/> 
+            <Text text="{Ekorg}"/> 
+            <Text text="{Status}"/> 
+          
+            
+        </cells>
+        </ColumnListItem>
+        </items>              
+        </Table>    
+    </Page>
+</mvc:View>

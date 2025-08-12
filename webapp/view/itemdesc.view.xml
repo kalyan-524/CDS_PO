@@ -1,0 +1,26 @@
+<mvc:View controllerName="ladera.cdspo.controller.itemdesc"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:f="sap.ui.layout.form">
+    <Page id="descpage" title="{i18n>title}" showNavButton="true" navButtonPress="onnavback" >
+  
+  <f:SimpleForm>
+     <f:content>
+                <Label text="Ebeln" />
+                <Text text="{itemdata>/ebeln}" />
+                <!-- <Label text="CompanyName" />
+                <Text text="{itemdata>/Customer/CompanyName}" />
+                <Label text="ContactName"/>
+                <Text text="{itemdata>/Customer/ContactName}" />
+                <Label text="ContactTitle" />
+                <Text text="{itemdata>/Customer/ContactTitle}" />
+                <Label text="Address" />
+                <Text text="{itemdata>/Customer/Address}" />
+                <Label text="City/Postal Code" />
+                <Text text="{itemdata>/Customer/City} - {itemdata>/Customer/PostalCode}" /> -->
+            
+        </f:content>
+    </f:SimpleForm>
+</Page>
+</mvc:View>
+
+   

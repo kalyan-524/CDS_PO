@@ -1,0 +1,52 @@
+<mvc:View controllerName="ladera.cdspo.controller.poitem"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="itempage" title="{i18n>title}" showNavButton="true" navButtonPress="onNavigationBack" >
+  
+  <!-- <f:SimpleForm>
+     <f:content>
+                <Label text="CustomerID" />
+                <Text text="{itemdata>/Customer/CustomerID}" />
+                <Label text="CompanyName" />
+                <Text text="{itemdata>/Customer/CompanyName}" />
+                <Label text="ContactName"/>
+                <Text text="{itemdata>/Customer/ContactName}" />
+                <Label text="ContactTitle" />
+                <Text text="{itemdata>/Customer/ContactTitle}" />
+                <Label text="Address" />
+                <Text text="{itemdata>/Customer/Address}" />
+                <Label text="City/Postal Code" />
+                <Text text="{itemdata>/Customer/City} - {itemdata>/Customer/PostalCode}" />
+            
+        </f:content>
+    </f:SimpleForm> -->
+
+
+    <Table id = "item" items = "{itemdata>/}">
+<columns>
+    <Column><Text text="Purchasing Document" /></Column>
+    <Column><Text text="Item Num of Purc Doc" /></Column>
+    <Column><Text text="Plant" /></Column>
+    <Column><Text text="Storage Location" /></Column>  
+    <Column><Text text="Target Quantity" /></Column>
+    <Column><Text text="Net Price" /></Column>   
+    <!-- <Column><Text text="Meins" /></Column>
+    <Column><Text text="Waers" /></Column> -->
+  </columns>
+  <items>
+    <ColumnListItem type="Navigation" press="ondescPress">
+      <cells>
+        <Text text="{itemdata>Ebeln}"/>
+        <Text text="{itemdata>Ebelp}"/>
+        <Text text="{itemdata>Werks}"/>
+        <Text text="{itemdata>Lgort}"/>
+        <Text text="{itemdata>Ktmng}"/>
+        <Text text="{itemdata>Netpr}"/>
+        <!-- <Text text="{itemdata>Meins}"/>
+        <Text text="{itemdata>Waers}"/> -->
+      </cells>
+    </ColumnListItem>
+  </items>
+</Table>
+    </Page>
+</mvc:View>
